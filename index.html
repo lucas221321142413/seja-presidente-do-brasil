@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Simulador de governo, crises, economia, Congresso e eleições.">
+<title>PRESIDENTE: Negócios Reais — Edição Completa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<header><h1>🇧🇷 PRESIDENTE: Negócios Reais</h1><p>Governe o Brasil, negocie com o Congresso e conquiste a reeleição.</p><p id="mesLabel"><b>Configure sua campanha para começar.</b></p></header>
+<section id="setup" class="card setup">
+<h2>🎬 Nova campanha</h2>
+<div class="setup-grid">
+<label>Dificuldade<select id="dificuldade"><option value="facil">Fácil</option><option value="normal" selected>Normal</option><option value="dificil">Difícil</option></select></label>
+<label>Partido<select id="partido"><option value="trabalhista">Trabalhista</option><option value="liberal">Liberal</option><option value="verde">Ambientalista</option><option value="nacionalista">Nacionalista</option></select></label>
+<label>Ministro da Economia<select id="minEconomia"><option value="tecnico">Técnico</option><option value="empresario">Empresário</option><option value="social">Desenvolvimentista</option></select></label>
+<label>Ministro do Meio Ambiente<select id="minAmbiente"><option value="cientista">Cientista</option><option value="produtor">Produtor rural</option><option value="ativista">Ativista</option></select></label>
+</div><button id="btnStart" class="start" type="button">▶️ COMEÇAR GOVERNO</button><button id="btnLoad" class="load" type="button">📂 CARREGAR PARTIDA</button>
+</section>
+<div id="game" hidden>
+<section class="stats" aria-label="Indicadores"><div class="stat"><span>❤️</span><b id="aprov">65%</b><label>Aprovação</label><div class="bar"><i id="barAprov"></i></div></div><div class="stat"><span>📈</span><b id="econ">60%</b><label>Economia</label><div class="bar"><i id="barEcon"></i></div></div><div class="stat"><span>💰</span><b id="cofre">70%</b><label>Cofres</label><div class="bar"><i id="barCofre"></i></div></div><div class="stat"><span>🌳</span><b id="amb">55%</b><label>Ambiente</label><div class="bar"><i id="barAmb"></i></div></div></section>
+<section class="mini-stats"><div>🔥 Inflação <b id="inflacao">6%</b></div><div>👷 Desemprego <b id="desemprego">9%</b></div><div>🏭 PIB <b id="pib">2%</b></div><div>📉 Dívida <b id="divida">62%</b></div></section>
+<section id="jogo"><div class="card decision-card"><span class="badge" id="categoria">ECONOMIA</span><h2 id="titulo">Carregando...</h2><p id="descricao"></p><div class="news" id="noticia">📰 ...</div><div class="btns"><button class="btn-a" id="btn0" type="button"><span id="op1"></span><small id="op1d"></small></button><button class="btn-b" id="btn1" type="button"><span id="op2"></span><small id="op2d"></small></button><button class="btn-c" id="btn2" type="button"><span id="op3"></span><small id="op3d"></small></button></div><p id="statusJS" class="status-js">⏳ Aguardando JavaScript...</p></div>
+<div class="two-col"><div class="card"><h3>🏛️ Congresso Nacional</h3><div class="congresso"><div><b>Câmara</b><small>513 deputados</small><strong id="camara">56%</strong><div class="bar"><i id="barCamara"></i></div></div><div><b>Senado</b><small>81 senadores</small><strong id="senado">51%</strong><div class="bar"><i id="barSenado"></i></div></div></div><p id="humorCongresso" class="hint"></p><h4>Projeto em votação</h4><p id="projetoLei">Nenhum projeto no momento.</p><button id="btnProjeto" class="secondary" type="button">📜 Negociar projeto</button></div><div class="card"><h3>🗺️ Aprovação regional</h3><div id="regioes" class="regions"></div></div></div>
+<div class="two-col"><div class="card"><h3>🎯 Metas do mandato</h3><div id="metas" class="goals"></div></div><div class="card"><h3>🏅 Conquistas</h3><div id="conquistas" class="achievements"></div></div></div>
+<div class="card"><h3>🏢 Empresas e ministros</h3><div id="empresas" class="empresas"></div><div id="ministros" class="ministros"></div></div>
+<div class="card"><h3>📜 Histórico, imprensa e redes</h3><div id="media" class="news"></div><div class="log" id="log"></div></div>
+</section></div>
+<section id="gameOver"><h1 id="fimTitulo"></h1><p id="fimTexto"></p><button class="restart" id="btnRestart" type="button">🔄 NOVA CAMPANHA</button></section>
+</main><script src="script.js?v=10"></script>
+</body></html>
